@@ -1,6 +1,6 @@
 Welcome to the playground wiki!
-1. First
-2. Second
+* First
+* Second
 ![a image](wiki/images/pybv10b-DFU_quick_ref.png)
 
 1. First
